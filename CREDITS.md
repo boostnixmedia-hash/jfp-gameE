@@ -100,6 +100,12 @@ plastic_crate_01, plastic_crate_02, cardboard_box_01, cement_bag, yellow_onion, 
 plastic_monobloc_chair_01, trashbag, modular_electric_cables. Placed by jfp/src/corner.ts footpathGoods().
 The hawker's checked cloth is drawn in code (our own). Ideas for the footpath came from the owner's reference videos (look only; nothing copied).
 
+## Texture compression (Jan 2027)
+- KTX2 / Basis Universal decoder: `assets/ktx2/babylon.ktx2Decoder.js` from npm babylonjs-ktx2decoder 8.56 (Babylon.js, Apache 2.0),
+  `assets/ktx2/msc_basis_transcoder.js` and `.wasm` from npm @babylonjs/ktx2decoder 9.40 (Basis Universal transcoder by Binomial / Khronos, Apache 2.0).
+- The compressed textures (`assets/tex/ktx/`, and the textures inside `assets/people/*.glb` and `assets/veh2/*.glb`) are the same
+  textures listed above, only re-encoded (same licences).
+
 ## Not used
 "Bishal Dakati: Bangladesh" vehicles (CC BY 4.0) from the earlier version are no longer used.
 Sketchfab models were skipped (they need an account). Dhaka street recordings on studio.smu.ca were
