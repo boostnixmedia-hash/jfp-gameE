@@ -110,3 +110,7 @@ The hawker's checked cloth is drawn in code (our own). Ideas for the footpath ca
 "Bishal Dakati: Bangladesh" vehicles (CC BY 4.0) from the earlier version are no longer used.
 Sketchfab models were skipped (they need an account). Dhaka street recordings on studio.smu.ca were
 listened to only, not put in the game.
+
+## CNG auto-rickshaw (Jan 2027)
+- Model `assets/veh2/cng-own.glb`: made by us from plain shapes with a script (tools/cng/build-cng.py, Blender). Our own work, no outside model.
+- Painted art on it (flower strips, "CNG" letters, bird, flower hood cloth, rosettes, seat cloth, plate): drawn by our own script (tools/cng/paint-cng.py). Look inspired by Dhaka CNGs in general; no logo or brand copied.
